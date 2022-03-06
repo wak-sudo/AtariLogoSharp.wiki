@@ -32,7 +32,7 @@ Commands can be combined freely.
 
 ## Turtles commands
 
-`TELL turtleID` - or to select multiple - `TELL [ turtleID1 turtleID2, ...]` - a new turtle appears (the first one has index 0), 
+`TELL turtleID` - or to select multiple - `TELL [ turtleID1 turtleID2 ...]` - a new turtle appears (the first one has index 0), 
 
 All commands appearing after the TELL command apply to the called turtle until the next TELL call.
 
