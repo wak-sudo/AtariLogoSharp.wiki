@@ -81,6 +81,8 @@ Parameters represent numbers, each parameter name starts with ':'
 
 `TO SQUARE :LENGTH REPEAT 4 [ FD :LENGTH RT 90 ] END`
 
+`TO HYPOTROCHOID REPEAT 20 [ REPEAT 180 [ FD 1 RT 2] RT 18] HT`
+
 ### Invoke
 
 To invoke the procedure, type its name and provide the required number of parameters.
@@ -90,6 +92,8 @@ To invoke the procedure, type its name and provide the required number of parame
 `STAR`
 
 `SQUARE 100`
+
+`HYPOTROCHOID`
 
 ### Edit & View & Delete
 
