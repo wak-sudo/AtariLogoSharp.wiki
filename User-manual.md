@@ -81,7 +81,7 @@ Parameters represent numbers, each parameter name starts with ':'
 
 `TO SQUARE :LENGTH REPEAT 4 [ FD :LENGTH RT 90 ] END`
 
-`TO HYPOTROCHOID REPEAT 20 [ REPEAT 180 [ FD 1 RT 2] RT 18] HT`
+`TO HYPOTROCHOID REPEAT 20 [ REPEAT 180 [ FD 1 RT 2] RT 18] HT END`
 
 ### Invoke
 
